@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#f0f0f0"/>
+  <rect x="0" y="0" width="640" height="88" fill="#1a1a1a"/>
+  <circle cx="180" cy="205" r="38" fill="#f97316"/>
+  <circle cx="320" cy="190" r="38" fill="#f97316"/>
+  <circle cx="460" cy="205" r="38" fill="#f97316"/>
+  <g stroke="#1a1a1a" stroke-width="18" stroke-linecap="round">
+    <path d="M180 246v80M320 232v94M460 246v80"/>
+    <path d="M126 274h108M266 264h108M406 274h108"/>
+  </g>
+  <text x="320" y="65" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#fff">Clases grupales</text>
+</svg>

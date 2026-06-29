@@ -1,0 +1,26 @@
+// Personalizacion simple del tema Bootstrap para FitGym.
+$primary: #f97316;
+$dark: #1a1a1a;
+$light: #f5f5f5;
+$body-color: #252525;
+$font-family-sans-serif: "Open Sans", Arial, sans-serif;
+$headings-font-family: "Oswald", Arial, sans-serif;
+$border-radius: .35rem;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+.brand-title,
+.section-title,
+.hero-title {
+  font-family: $headings-font-family;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.text-brand {
+  color: $primary;
+}
+
+.bg-brand-dark {
+  background-color: $dark;
+}

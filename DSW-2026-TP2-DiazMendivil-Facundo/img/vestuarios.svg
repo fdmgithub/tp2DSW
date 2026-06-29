@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#f7f7f7"/>
+  <rect x="96" y="70" width="448" height="238" rx="12" fill="#e2e2e2"/>
+  <g fill="#1a1a1a">
+    <rect x="126" y="100" width="82" height="178" rx="8"/>
+    <rect x="230" y="100" width="82" height="178" rx="8"/>
+    <rect x="334" y="100" width="82" height="178" rx="8"/>
+    <rect x="438" y="100" width="82" height="178" rx="8"/>
+  </g>
+  <g fill="#f97316">
+    <circle cx="190" cy="190" r="8"/>
+    <circle cx="294" cy="190" r="8"/>
+    <circle cx="398" cy="190" r="8"/>
+    <circle cx="502" cy="190" r="8"/>
+  </g>
+  <text x="320" y="352" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#1a1a1a">Vestuarios</text>
+</svg>

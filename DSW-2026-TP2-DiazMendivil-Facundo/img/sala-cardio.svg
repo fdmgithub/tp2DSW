@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#f5f5f5"/>
+  <rect y="282" width="640" height="118" fill="#dedede"/>
+  <g fill="none" stroke="#1a1a1a" stroke-width="16" stroke-linecap="round">
+    <path d="M145 275h110l38-118h72l48 118h90"/>
+    <circle cx="190" cy="276" r="44"/>
+    <circle cx="465" cy="276" r="44"/>
+  </g>
+  <path d="M330 130h95" stroke="#f97316" stroke-width="18" stroke-linecap="round"/>
+  <text x="320" y="340" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#1a1a1a">Cardio</text>
+</svg>

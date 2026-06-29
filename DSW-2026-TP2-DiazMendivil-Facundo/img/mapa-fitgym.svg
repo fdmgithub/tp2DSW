@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260">
+  <rect width="900" height="260" fill="#dbe8da"/>
+  <path d="M0 96h900M0 190h900M170 0v260M390 0v260M665 0v260" stroke="#b9cdb8" stroke-width="18"/>
+  <path d="M0 135h900M270 0v260" stroke="#fff" stroke-width="8" opacity=".7"/>
+  <circle cx="520" cy="128" r="28" fill="#f97316"/>
+  <circle cx="520" cy="128" r="10" fill="#fff"/>
+  <text x="520" y="78" font-family="Arial, sans-serif" font-size="28" font-weight="700" text-anchor="middle" fill="#2d5b32">FitGym</text>
+  <text x="520" y="178" font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#2d5b32">Av. Ejemplo 1234, Santa Fe</text>
+</svg>
